@@ -1,0 +1,19 @@
+# ServerSwap configuration - list your target servers here
+# The plugin will create permissions for each entry automatically:
+#   serverswap.use.<server>
+#   serverswap.use.others.<server>
+# You can also grant the wildcard permissions:
+#   serverswap.use.*
+#   serverswap.use.others.*
+
+servers:
+  Hub:
+    address: hub.example.com
+    port: 25565
+  Minigames:
+    address: minigames.example.com
+    port: 25565
+
+autoRedirect:
+  play.example.com: Hub
+  pvp.example.com: Minigames
